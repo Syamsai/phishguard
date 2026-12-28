@@ -1,0 +1,1 @@
+import{j as r}from"./index-BGlFmiDJ.js";import{B as t}from"./badge-CS_KcNAH.js";const o={SAFE:"safe",LOW:"low",MEDIUM:"medium",HIGH:"high",CRITICAL:"critical"};function n({risk:a,className:i}){return r.jsx(t,{variant:o[a],className:i,children:a})}export{n as R};
